@@ -1,6 +1,6 @@
 {
   "name": "@kyletaylored/datadog-ci",
-  "version": "5.6.0",
+  "version": "5.6.1",
   "description": "Use Datadog from your CI.",
   "license": "Apache-2.0",
   "keywords": [
@@ -33,7 +33,7 @@
   ],
   "publishConfig": {
     "registry": "https://npm.pkg.github.com",
-    "access": "restricted"
+    "access": "public"
   },
   "scripts": {
     "build": "yarn package:clean; yarn package:build",
