@@ -1889,34 +1889,6 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@datadog/datadog-ci@workspace:packages/datadog-ci":
-  version: 0.0.0-use.local
-  resolution: "@datadog/datadog-ci@workspace:packages/datadog-ci"
-  dependencies:
-    "@datadog/datadog-ci-base": "workspace:*"
-    "@datadog/datadog-ci-plugin-coverage": "workspace:*"
-    "@datadog/datadog-ci-plugin-deployment": "workspace:*"
-    "@datadog/datadog-ci-plugin-dora": "workspace:*"
-    "@datadog/datadog-ci-plugin-gate": "workspace:*"
-    "@datadog/datadog-ci-plugin-junit": "workspace:*"
-    "@datadog/datadog-ci-plugin-sarif": "workspace:*"
-    "@datadog/datadog-ci-plugin-sbom": "workspace:*"
-    "@types/jest": "npm:29.5.3"
-    "@types/js-yaml": "npm:^4.0.5"
-    "@types/semver": "npm:^7.7.1"
-    axios: "npm:^1.12.1"
-    chalk: "npm:3.0.0"
-    clipanion: "npm:^3.2.1"
-    esbuild: "npm:^0.25.9"
-    js-yaml: "npm:4.1.1"
-    semver: "npm:^7.5.3"
-    typanion: "npm:^3.14.0"
-    upath: "npm:^2.0.1"
-  bin:
-    datadog-ci: dist/cli.js
-  languageName: unknown
-  linkType: soft
-
 "@datadog/flagging-core@npm:0.1.0-preview.10":
   version: 0.1.0-preview.10
   resolution: "@datadog/flagging-core@npm:0.1.0-preview.10"
@@ -2949,6 +2921,34 @@ __metadata:
   checksum: 10/07455477a0123d9a38afb503739eeff2c5424afa8d3dbdcc7f9502f13604488a4b1d9742fc7288832a52a6422cf1e1c0a1d51f69a39052f14d27c9a0420b6629
   languageName: node
   linkType: hard
+
+"@kyletaylored/datadog-ci@workspace:packages/datadog-ci":
+  version: 0.0.0-use.local
+  resolution: "@kyletaylored/datadog-ci@workspace:packages/datadog-ci"
+  dependencies:
+    "@datadog/datadog-ci-base": "workspace:*"
+    "@datadog/datadog-ci-plugin-coverage": "workspace:*"
+    "@datadog/datadog-ci-plugin-deployment": "workspace:*"
+    "@datadog/datadog-ci-plugin-dora": "workspace:*"
+    "@datadog/datadog-ci-plugin-gate": "workspace:*"
+    "@datadog/datadog-ci-plugin-junit": "workspace:*"
+    "@datadog/datadog-ci-plugin-sarif": "workspace:*"
+    "@datadog/datadog-ci-plugin-sbom": "workspace:*"
+    "@types/jest": "npm:29.5.3"
+    "@types/js-yaml": "npm:^4.0.5"
+    "@types/semver": "npm:^7.7.1"
+    axios: "npm:^1.12.1"
+    chalk: "npm:3.0.0"
+    clipanion: "npm:^3.2.1"
+    esbuild: "npm:^0.25.9"
+    js-yaml: "npm:4.1.1"
+    semver: "npm:^7.5.3"
+    typanion: "npm:^3.14.0"
+    upath: "npm:^2.0.1"
+  bin:
+    datadog-ci: dist/cli.js
+  languageName: unknown
+  linkType: soft
 
 "@microsoft/eslint-formatter-sarif@npm:^3.1.0":
   version: 3.1.0
